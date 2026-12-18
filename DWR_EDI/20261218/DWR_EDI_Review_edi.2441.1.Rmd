@@ -1,0 +1,162 @@
+---
+title: "DWR_EDI_Review_edi.2441.1"
+author: "Amanda Maguire" "amanda.maguire@wildlife.ca.gov"
+date: "2026-12-17"
+output: html_document
+---
+
+Load and format data.
+```{r }
+library(tidyverse)
+library(dplyr)
+library(tidyr)
+library(purrr)
+setwd("C:/Repositories_FRP_GIT/Continuous-Sonde/DWR_EDI")
+
+
+# Load data files
+file_path <- "C:/Repositories_FRP_GIT/Continuous-Sonde/DWR_EDI/20261218/edi.2441.1/"
+file_list <- list.files(file_path, pattern = "\\.csv$")
+file_list <- file_list[-5] # remove FRP_StationMetadata.csv
+data <- sapply(paste0(file_path,file_list), read.csv, simplify = FALSE) 
+df_cwq <- data %>% bind_rows(.id="id")
+
+
+# Review data
+head(df_cwq)
+str(df_cwq)
+
+length(unique(df_cwq$time)) # 15 minute data contains 96 data points per 24 hour period & per station. Length of 9868 suggests time stamps are not consistently on the 15 minute interval, i.e., :00, :15, :30, and :45.
+sort(unique(df_cwq$time))
+
+sort(unique(df_cwq$date))
+length(unique(df_cwq$date))
+unique(is.na(df_cwq$date)) # FALSE (as expected)
+range(df_cwq$date) # "2019-05-09" "2026-06-11"
+
+
+# Clean data
+
+  #split dataframe by Site and then use custom function to parse and fill DateTime stamps.
+df_list <- df_cwq %>% split(.$SiteName)
+
+  #Custom function
+clean <- function( x) {
+df_cwq <- x %>% mutate(date_time = paste(date,time)) # creates a timestamp column
+df_cwq <- df_cwq %>% mutate(date_time = ymd_hms(date_time)) # parses date_time
+df_cwq$DateTime <- df_cwq$date_time # duplicates DateTime
+
+#Parse DateTime
+    #Note: Use "mutate(DT = floor_date(DateTime,unit = "15 mins"))" to correct timestamp intervals not on the 15 minute mark (ideally timestamp errors are corrected during importing process and/or in Hydstra).
+result <- df_cwq %>% 
+    mutate(Year = year(DateTime), 
+           Month = month(DateTime), 
+           # floor_date(DateTime, unit = "minute")) function corrects offset seconds not on :00 
+           DateTime = floor_date(DateTime, unit = "15 minute")) %>%
+   complete(DateTime = seq.POSIXt(min(DateTime), 
+                                   max(DateTime), 
+                                   by = "15 min")) 
+
+return(result)
+
+}
+
+  #Run function for each dataframe in df_list
+completed_list <- map(df_list, ~ .x %>%
+  clean()
+  )
+
+# brief check that missing timestamps were inserted.
+head(completed_list$YFF)
+unique(completed_list$YFF$DateTime=="2019-10-02 00:15:00")
+completed_list$YFF[which(completed_list$YFF$DateTime=="2019-10-02 00:15:00"),]
+completed_list$YFF %>% filter(is.na(id))
+
+# Add Appropriate SiteName to each list item
+sites <- names(completed_list)
+for(i in sites) {
+  #print(i)
+  col_name <- unique(completed_list[[i]]$SiteName[1])
+  completed_list[[col_name]] <- completed_list[[col_name]] %>% mutate(SiteName = col_name) }
+
+
+# join list and remove extra dataframes
+df_all <- bind_rows(completed_list)
+rm(completed_list,df_cwq,df_list)
+  
+  
+# Plot 15 min data
+df_all %>% ggplot(., aes(x=DateTime,y=Depth_m)) + geom_line() + geom_line() + facet_wrap(~SiteName, ncol = 1, scales = "free_y")
+# zoom in on each timeseries
+df_all %>% ggplot(., aes(x=DateTime,y=Depth_m)) + geom_line() + geom_line() + facet_wrap(~SiteName, ncol = 1, scales = "free")
+
+df_all_pivot <- df_all %>% pivot_longer(cols = 6:18, names_to = "param", values_to = "val")
+
+# save(df_all,df_all_pivot, 
+#      file = paste0("C:/Repositories_FRP_GIT/Continuous-Sonde/DWR_EDI/20261218/FRP.CWQ_",Sys.Date(),".RData"))
+
+```
+
+
+Add Grouping variables
+```{r }
+# add grouping variables  
+resto<-data.frame(Location=c('Yolo Flyway Farms', 'Decker Island', 'Tule Red_Pond C', 'Winter Island', 'Prospect Island', 'Lower Yolo Ranch', 'Wings Landing', 'Arnold Slough', 'Bradmoor Island', 'Chipps Island', 'Lookout Slough','Decker_Breach','Lower Yolo Stairsteps','Tule Red_Breach','Tule Red_Main'), 
+                  SiteName=c('YFF', 'DKR', 'TRC', 'WNT', 'PROS', 'LYR', 'WNG', 'ARN', 'BRD', 'CHIP', 'LOS','DKR-Breach','LYS','TRB','TRM'),
+                  restodate=c('2018-09-28', '2018-10-11', '2019-10-15', '2019-09-25', '2026-09-01', '2020-10-01', '2020-11-13', '2021-10-12', '2022-11-17', '2025-10-01', '2024-09-18','2018-10-11','2020-10-01','2019-10-15','2019-10-15'),
+                  Region=c('Cache Slough Complex', 'Lower Sacramento-San Joaquin', 'Grizzly Bay', 'Confluence', 'Cache Slough Complex', 'Cache Slough Complex', 'W Suisun Marsh', 'E Suisun Marsh', 'E Suisun Marsh', 'Confluence', 'Cache Slough Complex','Lower Sacramento-San Joaquin','Cache Slough Complex','Grizzly Bay','Grizzly Bay'))
+#Note dates on first of month are estimates
+resto$restodate<-as.Date(resto$restodate)
+resto<-unique.data.frame(resto)  
+resto
+
+df_clean <- df_all_pivot %>% select(DateTime,SiteName,Year,Month,param, val) 
+df_clean <- left_join(df_clean,resto)
+rm(df_all_pivot,resto)
+```
+
+
+Review 15 min data for poor data quality and outliers.
+```{r }
+# export to pdf for efficiency and review
+pdf(file = "20261218/figures/FRP_continuous.pdf")
+df_clean %>% split(.$param) %>% 
+  map(~ ggplot(., aes(x=DateTime, y = val, col = SiteName)) + 
+        geom_line() + 
+        ggtitle(.$param) +
+        facet_wrap(~Region, scales = "free"))
+dev.off()
+
+
+# Summary table
+summary(df_all) 
+# note negatives: ODO_sat, Turb_FNU, Chloro_RFU, Chloro_ugL, TALPC_RFU, TALPC_ugL, fDOM_RFU 
+# note maximums
+
+tbl <-df_clean %>% group_by(SiteName,Month,Year,param) %>% summarise(mean = mean(val, na.rm = TRUE),
+                                                               min = min(val, na.rm = TRUE),
+                                                               max = max(val, na.rm = TRUE),
+                                                               sd = sd(val, na.rm = TRUE)) 
+
+
+```
+
+
+```{r }
+```
+
+
+Daily Averages
+```{r}
+
+# Calculate and Plot daily avg data
+df_avg <- df_clean %>% mutate(Date = as.Date(DateTime)) %>% group_by(SiteName,param,Date,Region)  %>% summarise(davg = mean(val, na.rm = TRUE), n = n()) %>% ungroup()
+
+df_avg %>% filter(param%in%"ODO_sat",year(Date)%in%"2025") %>% 
+  ggplot(., aes(x=Date, y = davg, col = SiteName)) + 
+  geom_line() +
+  theme_bw()+  
+  facet_wrap(~Region)
+
+```
+

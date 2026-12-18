@@ -1,0 +1,4752 @@
+
+   
+      
+         EDI-166ebf44ac70835c7ebce152e2219ae5eab16418
+         all
+      
+      
+         https://orcid.org/0009-0007-8341-8312
+         all
+      
+      
+         public
+         read
+      
+   
+   
+      doi:10.6073/pasta/6ec3d3a0dbfe3171df6521d9c62575b9Fish Restoration Program Tidal Wetland Restoration Continuous Monitoring (15-minute) in Upper San Francisco Estuary, 2019-ongoing
+      
+         Emma Mendonsa
+         California Department of Water Resources
+         Senior Environmental Scientist (Specialist)
+         emma.mendonsa@water.ca.gov
+         0009-0007-8341-8312
+      
+      
+         Brian Armstrong
+         California Department of Water Resources
+         Environmental Scientist
+         brian.armstrong@water.ca.gov
+         0009-0009-1520-7518
+      
+      
+         Kara Sjostrom
+         California Department of Water Resources
+         Environmental Scientist
+         kara.sjostrom@water.ca.gov
+         0009-0003-0411-8049
+      
+      
+         Laurel Richardson
+         California Department of Water Resources
+         Environmental Scientist
+         laurel.richardson@water.ca.gov
+         0009-0007-6398-8246
+      
+      
+         Emily Read
+         California Department of Water Resources
+         Senior Environmental Scientist (Specialist)
+         emily.read@water.ca.gov
+         0009-0008-7121-1522
+      
+      
+         Anthony Elias-Linarez
+         California Department of Water Resources
+         Environmental Scientist
+         Anthony.Linarez@water.ca.gov
+         0009-0007-8596-7147
+      
+      
+         Ethan Lange
+         California Department of Water Resources
+         ethan.lange@wildlife.ca.gov
+         0009-0007-6285-4748
+      
+      2026-10-09
+      
+         The DWR Fish Restoration Program (FRP) Continuous Water Quality Monitoring Team tracks the interior water quality of FRP tidal habitat restoration sites. This dataset captures 15-minute interval data at 13 monitoring stations, utilizing YSI EXO sondes to record water quality measurements. This dataset will be updated annually.
+         
+         Within the interior of each FRP restoration site, there is at least one multi-parameter water quality instrument collecting regular 15-minute data. The suite of environmental parameters includes dissolved oxygen, water temperature, pH, specific conductance, turbidity, chlorophyll a, phycocyanin, dissolved organic carbon, and depth of measurement below water surface. Each water quality station is installed following the construction of a FRP tidal habitat restoration project. The data continues to be collected at each station for several years after construction. 
+         
+         This dataset complements the CDFW Fish Restoration Program Monitoring Team's discrete and biological dataset (https://doi.org/10.6073/pasta/8a596c0a93a8f88e2e6dd4553b7280e2) and aims to assist in determining the effectiveness of 8,000+ acres of tidal wetland restoration in the Upper San Francisco Estuary (Sacramento-San Joaquin Delta and Suisun Marsh). FRP restoration is pursuant to requirements in the 2008/2009 and 2019 Biological Opinions for state and federal water project operations. 
+      
+      
+         Upper San Francisco Estuary
+         Sacramento-San Joaquin Delta
+         Suisun Marsh
+         tidal habitat
+      
+      
+         restoration
+         water quality
+         LTER Controlled Vocabulary
+      
+      
+         This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.
+      
+      
+         Creative Commons Attribution 4.0 International
+         https://spdx.org/licenses/CC-BY-4.0
+         CC-BY-4.0
+      
+      https://doi.org/10.6073/pasta/6ec3d3a0dbfe3171df6521d9c62575b9
+         
+            Upper San Francisco Estuary (Sacramento-San Joaquin Delta and Suisun Marsh)
+            
+               -122.045
+               -121.585
+               38.373
+               37.997
+            
+         
+         
+            
+               
+                  2019
+               
+               
+                  2026
+               
+            
+         
+      
+      
+         
+            Data collection is ongoing. See FRP_StationMetadata to know which stations have been retired. Station retirement will occur at a tiered pace, based on number of years post-construction and program resource availability. 
+         
+         annually
+      
+      
+         Emma Mendonsa
+         California Department of Water Resources
+         Senior Environmental Scientist (Specialist)
+         emma.mendonsa@water.ca.gov
+         0009-0007-8341-8312
+      
+      
+         Environmental Data Initiative
+         info@edirepository.org
+         https://edirepository.org
+         0330j0z60
+      
+      Environmental Data Initiative
+      
+         
+            
+               For this dataset water quality parameters were collected using YSI EXO2 multiparameter water quality sondes from Xylem (https://www.ysi.com/exo2). Water quality parameters included in this dataset are water temperature, specific conductivity, dissolved oxygen, fluorescence (chlorophyll), pH, and turbidity. The FRP Continuous Water Quality Monitoring Team (Team) is the data manager and performs regular visual inspection of the data for anomalous data or other non-representative outliers. The Team adheres to strict calibration standard operating procedures which are performed before a sonde is deployed. The Team does a field drift calculation and performs a final post-deployment accuracy verification test in laboratory settings. The field drift calculation and post-deployment accuracy test are combined to calculate total drift error (environmental drift + calibration drift = total drift error). Data that is determined to be non-representative is either removed or flagged as not available. This dataset is filtered for data which have passed the Team's data validation procedures. Data that did not pass validation or data not collected due to equipment malfunction are not reported in this dataset. Data was processed and complied in R Studio. Please use the contact for this dataset for any further QA/QC inquiries.
+            
+            YSI EXO2 multiparameter water quality sondes from Xylem
+         
+         
+            
+               Reporting Turbidity in FNU
+               
+               Historically, DWR collected and reported turbidity in Nephelometric Turbidity Units (NTU). However, in 2021, DWR began collecting and reporting turbidity in Formazin Nephelometric Units (FNU) to better reflect the methodology used by its turbidity sensors. NTU measurements are based on EPA method 180.1 while FNU is based on ISO 7027. Both NTU and FNU measure scattered light at 90 degrees from the incident light beam, but NTU is measured with a white light, whereas the FNU is measured with an infrared light source. The turbidity sensors manufactured by YSI follow the ISO 7027 method and thus reporting in FNU is more appropriate. According to the sensor manufacturer, NTU and FNU are comparable and no conversion of data values are required. (https://www.ysi.com/file%20library/documents/technical%20notes/t627_turbidity_units_and_calibration_solutions.pdf) Therefore, to better reflect the methodology of turbidity collection, and to be consistent with future DWR datasets, the Team has decided to report all turbidity measurements collected with YSI sensors in FNU.
+            
+         
+      
+      
+         Fish Restoration Program at the Division of Integrated Science and Engineering in the California Department of Water Resources
+         
+            Emma Mendonsa
+            California Department of Water Resources
+            Senior Environmental Scientist (Specialist)
+            emma.mendonsa@water.ca.gov
+            0009-0007-8341-8312
+            Data Manager
+         
+         
+            Brian Armstrong
+            California Department of Water Resources
+            Environmental Scientist
+            brian.armstrong@water.ca.gov
+            0009-0009-1520-7518
+            Field Manager
+         
+         
+            Kara Sjostrom
+            California Department of Water Resources
+            Environmental Scientist
+            kara.sjostrom@water.ca.gov
+            0009-0003-0411-8049
+            Field Manager
+         
+         
+            Laurel Richardson
+            California Department of Water Resources
+            Environmental Scientist
+            laurel.richardson@water.ca.gov
+            0009-0007-6398-8246
+            Site Manager
+         
+         
+            Anthony Elias-Linarez
+            California Department of Water Resources
+            Environmental Scientist
+            Anthony.Linarez@water.ca.gov
+            0009-0007-8596-7147
+            Site Manager
+         
+         
+            Emily Read
+            California Department of Water Resources
+            Senior Environmental Scientist (Specialist)
+            emily.read@water.ca.gov
+            0009-0008-7121-1522
+            Site Manager
+         
+         
+            Ethan Lange
+            California Department of Water Resources
+            Fish & Wildlife Scientific Aid
+            ethan.lange@wildlife.ca.gov
+            0009-0007-6285-4748
+            Assistant Field Manager
+         
+         
+            The DWR Fish Restoration Program (FRP) Continuous Water Quality Monitoring Team tracks the onsite water quality at FRP tidal habitat restoration sites. 
+         
+      
+      
+         Arnold
+         Continuous (15-minute) water quality monitoring data at Arnold Island Tidal Habitat Restoration Site. Cursory data review conducted. From 2021 - ongoing
+         
+            ARN_EDI2.csv
+            8592276
+            6130e2fe02f1ecc6d0a1fd6d165ce230
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/d24d17e38303040df00c574b151b424a
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         103286
+      
+      
+         Bradmoor
+         Continuous (15-minute) water quality monitoring data at Bradmoor Island Tidal Habitat Restoration Site. Cursory data review conducted. From 2023 - ongoing
+         
+            BRD_EDI.csv
+            6951331
+            9415df38f16b7616a4a1081e6d98945f
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/16a290324be43e064b2f1a852a1300fd
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         82516
+      
+      
+         Decker
+         Continuous (15-minute) water quality monitoring data at Decker Island Tidal Habitat Restoration Site. Cursory data review conducted. From 2019 - ongoing
+         
+            DKR_EDI.csv
+            16241594
+            99b3a4cf357f86767b6cc2e9cf8a7c62
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/6fcd9f5982f630f8e72eb2a3d819bdaf
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               fDOM_QSU
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               float
+               
+                  
+                     
+                        quinineSulfateUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               fDOM_RFU
+               fDOM_RFU
+               Fluorescent Dissolved Organic Matter (fDOM, RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+         
+         no
+         178138
+      
+      
+         Decker Breach
+         Continuous (15-minute) water quality monitoring data at Decker Island Tidal Habitat Restoration Site, Breach Station. Cursory data review conducted. From 2019 - ongoing
+         
+            DKR-Breach_EDI.csv
+            2414334
+            f7e590740b375f005af17fa64372e600
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/1b55a1a6d9083bfb4f57561130624464
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               fDOM_QSU
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               float
+               
+                  
+                     
+                        quinineSulfateUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               fDOM_RFU
+               fDOM_RFU
+               Fluorescent Dissolved Organic Matter (fDOM, RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+         
+         no
+         27483
+      
+      
+         Lookout Slough
+         Continuous (15-minute) water quality monitoring data at Lookout Slough Tidal Habitat Restoration Site. Cursory data review conducted. From 2025 - ongoing
+         
+            LOS_EDI.csv
+            2745913
+            df8fa96e58f5ee072706b2ad5040bf7d
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/9870533150f418a4ea9677955fcf618b
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         32845
+      
+      
+         Lower Yolo Ranch
+         Continuous (15-minute) water quality monitoring data at Lower Yolo Ranch Tidal Habitat Restoration Site. Cursory data review conducted. From 2023 - ongoing
+         
+            LYR_EDI.csv
+            7416257
+            f11a6a783ee7129aa0290d3c09a52fcb
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/9e9bc14d1ccaf9a6d090186917eade41
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         89325
+      
+      
+         Lower Yolo Stairstep
+         Continuous (15-minute) water quality monitoring data outside the southern breach of Lower Yolo Ranch Tidal Habitat Restoration Site. Station name is Lower Yolo Stairstep. Cursory data review conducted. From 2024 - 2025.
+         
+            LYS_EDI.csv
+            4609850
+            d72065c8595fa6c24e4d17e256977c1a
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/fbe5d0c5bc2e2571a7de9e32a7e9b941
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               fDOM_QSU
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               float
+               
+                  
+                     
+                        quinineSulfateUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               fDOM_RFU
+               fDOM_RFU
+               Fluorescent Dissolved Organic Matter (fDOM, RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+         
+         no
+         51468
+      
+      
+         Tule Red Breach
+         Continuous (15-minute) water quality monitoring data at Tule Red Tidal Habitat Restoration Site, Breach station. Due to strong tidal conditions, station was retired and a new station (Tule Red Main Channel) was installed more interior to the site. Cursory data review conducted. From 2020- 2022.
+         
+            TRB_EDI.csv
+            2320927
+            a4cba038c1bf9bd3d48d34e0eef23e0f
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/73bd0ff95c3fbd5cf2a1c22f09fc4fa8
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         29201
+      
+      
+         Tule Red Pond C
+         Continuous (15-minute) water quality monitoring data at Tule Red Tidal Habitat Restoration Site, Pond C station. Cursory data review conducted. From 2022- ongoing.
+         
+            TRC_EDI.csv
+            12549212
+            0d126985cc6158111688c0d198e80c8c
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/042fdecac9280669942543924d59f1a3
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         152638
+      
+      
+         Tule Red Main Channel
+         Continuous (15-minute) water quality monitoring data at Tule Red Tidal Habitat Restoration Site, Main Channel station. Cursory data review conducted. From 2022- ongoing.
+         
+            TRM_EDI.csv
+            11061854
+            9a772ed2da5539e35c675c5897372acb
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/fedad526287db12cd8d848373a656b09
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               fDOM_QSU
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               float
+               
+                  
+                     
+                        quinineSulfateUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               fDOM_RFU
+               fDOM_RFU
+               Fluorescent Dissolved Organic Matter (fDOM, RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+         
+         no
+         124264
+      
+      
+         Wings
+         Continuous (15-minute) water quality monitoring data at Wings Island Tidal Habitat Restoration Site. Cursory data review conducted. From 2023 - ongoing.
+         
+            WNG_EDI.csv
+            9443284
+            d21e79b6cbfe680d51dc5bae4140b4c0
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/703e7b3b4e2a07715552e466e0d231bd
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         113402
+      
+      
+         Winter
+         Continuous (15-minute) water quality monitoring data at Winter Island Tidal Habitat Restoration Site. Cursory data review conducted. From 2023 - ongoing.
+         
+            WNT_EDI.csv
+            9440755
+            9728e7fa60e4296770f93549867105b1
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/b18e66b41efd9a3df1a7bc8758da1883
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+         
+         no
+         115434
+      
+      
+         Yolo Flyway Farms
+         Continuous (15-minute) water quality monitoring data at Yolo Flyway Farms Tidal Habitat Restoration Site. Cursory data review conducted. From 2019 - ongoing.
+         
+            YFF_EDI.csv
+            17613456
+            4ff13a325286ca846844929a777f9fdb
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/d4b04868328376cdc167323b84325b3a
+               
+            
+         
+         
+            
+               date
+               Date
+               Date
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               time
+               Time
+               Time
+               dateTime
+               
+                  
+                     hh:mm:ss
+                     
+                  
+               
+            
+            
+               SiteName
+               Site
+               Site Name of Tidal Habitat Restoration Project
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Depth_m
+               Sensor Depth
+               Depth of sensors below water surface
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               Temp_C
+               Water Temperature
+               Water Temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               SpCond_uScm
+               Specific Conductivity (uS/cm at 25ºC)
+               Specific Conductivity (uS/cm at 25ºC)
+               float
+               
+                  
+                     
+                        microsiemensPerCentimeter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroS-PER-CentiM
+               
+            
+            
+               ODO_sat
+               Dissolved Oxygen (% saturation)
+               Dissolved Oxygen (% saturation)
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               ODO_mgL
+               Dissolved Oxygen (mg/L)
+               Dissolved Oxygen (mg/L)
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               Turb_FNU
+               Turbidity (FNU)
+               Turbidity (FNU)
+               float
+               
+                  
+                     
+                        Formazin Nephelometric Units
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               pH
+               pH
+               pH
+               float
+               
+                  
+                     
+                        pH
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PH
+               
+            
+            
+               Chloro_RFU
+               Chlorophyll Fluorescence (RFU)
+               Chlorophyll Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               Chloro_ugL
+               Chlorophyll Fluorescence (ug/L)
+               Chlorophyll Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               TALPC_RFU
+               Phycocyanin Fluorescence (RFU)
+               Phycocyanin Fluorescence (RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+            
+            
+               TALPC_ugL
+               Phycocyanin Fluorescence (ug/L)
+               Phycocyanin Fluorescence (ug/L)
+               float
+               
+                  
+                     
+                        microgramPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No sensor was installed to collect data at this time OR Data point was removed in QAQC process
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroGM-PER-L
+               
+            
+            
+               fDOM_QSU
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               Fluorescent Dissolved Organic Matter (fDOM, QSU)
+               float
+               
+                  
+                     
+                        quinineSulfateUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+            
+               fDOM_RFU
+               fDOM_RFU
+               Fluorescent Dissolved Organic Matter (fDOM, RFU)
+               float
+               
+                  
+                     
+                        relativeFluorescenceUnits
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  NA
+                  No data is listed due to no sensor being installed, sensor malfunction, or outliers detected
+               
+            
+         
+         no
+         192549
+      
+      
+         FRP_StationMetadata
+         Metadata is listed for each site, including GPS coordinates and sensor information
+         
+            FRP_StationMetadata.csv
+            1952
+            33f538ec30cc573ca75888e94b79245e
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/edi/2441/1/7f7e3a54478959b7c5ad76f003ceb62c
+               
+            
+         
+         
+            
+               LocationIdentifier
+               LocationIdentifier
+               Station Acronym
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               LocationName
+               LocationName
+               Name of the Station
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               LocationType
+               LocationType
+               Defines the type of data collected
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Description
+               Description
+               Describes the equipment and sensors
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Latitude
+               Latitude
+               Lists the Station Latitude
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Longitude
+               Longitude
+               Lists the Station Longitude
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               InstallDate
+               InstallDate
+               Date when a station is installed
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+            
+            
+               RetireDate
+               RetireDate
+               Date from which a station is no longer active
+               dateTime
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+            
+            
+               EquipmentType
+               EquipmentType
+               Specific equipment type
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Deployment Type
+               Deployment Type
+               Station structure (buoy, standpipe, cable)
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               Active
+               Active
+               Lists whether the station is currently active or not.
+               string
+               
+                  
+                     
+                        
+                           
+                              N
+                              Station is not active. Data is no longer collected.
+                           
+                           
+                              Y
+                              Station is active. Data is collected.
+                           
+                        
+                     
+                  
+               
+            
+         
+         no
+         13
+      
+   
+   
+      
+         
+            
+               
+            
+            
+               
+            
+            
+               
+            
+            
+               
+            
+            
+               
+            
+         
+      
+   
+   
+      
+         
+      
+   

@@ -1,0 +1,14 @@
+﻿LocationIdentifier,LocationName,LocationType,Description,Latitude,Longitude,InstallDate,RetireDate,EquipmentType,Deployment Type,Active
+ARN,Arnold,Water Quality,"Sonde 15-min, Full sensor suite"," 38°10'45.11""N","121°54'23.44""W",2022-10-11,,YSI EXO2,Buoy,Y
+BRD,Bradmoor ,Water Quality,"Sonde 15-min, Full sensor suite"," 38°11'45.83""N","121°54'53.91""W",2023-11-21,,YSI EXO2,Buoy,Y
+WNG,Wings,Water Quality,"Sonde 15-min, Full sensor suite"," 38° 13' 14.33"" N","122° 2' 36.53"" W",2023-03-07,,YSI EXO2,Buoy,Y
+WNT,Winter,Water Quality,"Sonde 15-min, Full sensor suite"," 38° 2' 37.63"" N","121° 50' 57.33"" W",2023-01-26,,YSI EXO2,Buoy,Y
+DKR,Decker,Water Quality,"Sonde 15-min, Full sensor suite + FDOM"," 38° 5' 3.17"" N","121° 43' 26.41"" W",2019-05-01,,YSI EXO2,Cable,Y
+DKRB,Decker Breach,Water Quality,"Sonde 15-min, Full sensor suite + FDOM"," 38° 5' 1.96"" N","121° 43' 27.04"" W",2019-05-01,2021-08-05,YSI EXO2,Cable,N
+YFF,Yolo Flyway Farms,Water Quality,"Sonde 15-min, Full sensor suite + FDOM"," 38° 21' 37.75"" N","121° 38' 24.00"" W",2019-08-01,,YSI EXO2,Buoy,Y
+LYR,Lower Yolo Ranch ,Water Quality,"Sonde 15-min, Full sensor suite"," 38°21'1.91""N","121°39'42.51""W",2023-10-02,,YSI EXO2,Buoy,Y
+LYS,Lower Yolo Stairsteps,Water Quality,"Sonde 15-min, Full sensor suite"," 38°20'17.02""N","121°40'0.11""W",2024-01-11,2025-07-01,YSI EXO2,Buoy,N
+TRB,Tule Red Breach,Water Quality,"Sonde 15-min, Full sensor suite"," 38° 8'1.92""N","121°59'45.07""W",2020-01-01,2022-09-21,YSI EXO2,Standpipe,N
+TRM,Tule Red Main Channel,Water Quality,"Sonde 15-min, Full sensor suite"," 38° 7' 54.86"" N","121° 59' 27.53"" W",2022-10-20,,YSI EXO2,Buoy,Y
+TRC,Tule Red Pond C,Water Quality,"Sonde 15-min, Full sensor suite"," 38° 7' 5.21"" N","121° 58' 41.73"" W",2020-01-01,,YSI EXO2,Buoy,Y
+LOS,Lookout Slough,Water Quality,"Sonde 15-min, Full sensor suite","38°18'28.0""N","121° 42'20.0""W",2025-07-01,,YSI EXO2,Buoy,Y
